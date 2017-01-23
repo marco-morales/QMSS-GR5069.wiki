@@ -1,1 +1,2 @@
-Welcome to the QMSS-GR5069 wiki!
+
+This Wiki is intended to provide further context, references, additional readings and materials to accompany class materials for __QMSS GR5069 - Topics in Applied Data Science for Social Scientists__.
