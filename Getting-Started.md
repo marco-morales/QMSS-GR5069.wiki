@@ -1,5 +1,5 @@
 ## R
-If you are taking this course, you are probably not new to R. 
+If you are taking this course, you are probably not new to R. But if you need a handy refresher, make sure to revisit some of these resources:
 
 * [An Introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.pdf)
 * [R Code School](http://tryr.codeschool.com/)
