@@ -1,4 +1,7 @@
 
+If you are taking this course, you are probably not new to R
+
+
 
 
 
