@@ -18,7 +18,7 @@ You may also want to explore [one](https://www.fastcompany.com/3054413/know-it-a
 
 ## GitHub
 
-GitHub has done a great job of putting together and facilitating resources to make it intuitive and easy to use. It's not entirely intuitive at first, so you may want to start with some of these resources, and immediately get to play around with it.
+GitHub has done a great job of putting together and facilitating resources to make it easy to use (once you've understood it). It's not entirely intuitive at first, so you may want to start with some of these resources, and immediately get to play around with it.
 
 * [GitHub Help](https://help.github.com/) is a great place to start at the source
 * [git - the simple guide](http://rogerdudler.github.io/git-guide/) which is a perfect intro to GitHub
