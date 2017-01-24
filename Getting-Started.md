@@ -1,11 +1,10 @@
 ## R
-If you are taking this course, you are probably not new to R
+If you are taking this course, you are probably not new to R. 
 
+* [An Introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.pdf)
+* [R Code School](http://tryr.codeschool.com/)
 
-You may want to 
-
-Patrick Burns, 2011. [_The R Inferno_](http://www.burns-stat.com/pages/Tutor/R_inferno.pdf).
-
+Even if you're not new to R, you may have started to encounter things you simply cannot understand. Do not despair, there is a way out of the [_The R Inferno_](http://www.burns-stat.com/pages/Tutor/R_inferno.pdf). If you want to delve deeper into the structure of R to leverage it better with your coding, make sure to consult the first few chapters of [Advanced R](http://adv-r.had.co.nz/)
 
 ## Slack
 
@@ -17,13 +16,14 @@ Slack works on Markdown, so you may want to check out some [gimmicks](https://ge
 
 You may also want to explore [one](https://www.fastcompany.com/3054413/know-it-all/everything-you-are-afraid-to-ask-about-slack-etiquette) or [two](https://gist.github.com/chandracarney/f3c3e62bdeff75826d07) pieces commenting on Slack etiquette.
 
-# GitHub
+## GitHub
 
 GitHub has done a great job of putting together and facilitating resources to make it intuitive and easy to use. It's not entirely intuitive at first, so you may want to start with some of these resources, and immediately get to play around with it.
 
+* [GitHub Help](https://help.github.com/) is a great place to start at the source
 * [git - the simple guide](http://rogerdudler.github.io/git-guide/) which is a perfect intro to GitHub
 * [Try Git](https://www.codeschool.com/courses/try-git) a hands-on tutorial put together by CodeSchool and GitHub
 * the YouTube channel [GitHub training series](https://www.codeschool.com/courses/try-git)
 * [Git Reference](http://gitref.org/) guides put together by the GitHub team
 
-It's also quite simple to integrate GitHub with RStudio, you can read more in [Chapter 13](http://r-pkgs.had.co.nz/git.html) of _R Packages_. 
+It's also quite simple to integrate GitHub with [RStudio](https://www.rstudio.com/), you can read more in [Chapter 13](http://r-pkgs.had.co.nz/git.html) of _R Packages_. 
