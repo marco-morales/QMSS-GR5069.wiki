@@ -10,6 +10,6 @@ You may also want to explore [one](https://www.fastcompany.com/3054413/know-it-a
 
 # GitHub
 
-You can read more about using GitHub with RStudio in Chapter 13 of [_R Packages_](http://r-pkgs.had.co.nz/git.html). 
+You can read more about using GitHub with RStudio in [Chapter 13](http://r-pkgs.had.co.nz/git.html) of _R Packages_. 
 
 
