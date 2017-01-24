@@ -1,3 +1,5 @@
+A few resources that ensure you'll hit the ground running on week 2:
+
 ## R
 If you are taking this course, you are probably not new to R. But if you need a handy refresher, make sure to revisit some of these resources:
 
