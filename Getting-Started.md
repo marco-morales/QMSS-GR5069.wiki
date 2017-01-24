@@ -26,6 +26,6 @@ GitHub has done a great job of putting together and facilitating resources to ma
 * [git - the simple guide](http://rogerdudler.github.io/git-guide/) which is a perfect intro to GitHub
 * [Try Git](https://www.codeschool.com/courses/try-git) a hands-on tutorial put together by CodeSchool and GitHub
 * the YouTube channel [GitHub training series](https://www.codeschool.com/courses/try-git)
-* [Git Reference](http://gitref.org/) guides put together by the GitHub team
+* [Git Reference](http://gitref.org/) guides put together by the GitHub team, including a [Git Cheasheet](https://help.github.com/articles/git-cheatsheet/)
 
 It's also quite simple to integrate GitHub with [RStudio](https://www.rstudio.com/), you can read more in [Chapter 13](http://r-pkgs.had.co.nz/git.html) of _R Packages_. 
