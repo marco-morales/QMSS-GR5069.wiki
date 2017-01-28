@@ -3,8 +3,8 @@
 These three readings synthesize much of the current state of the art on what we know about forecasting:
 
 * a [piece](../tree/master/week_03/readings/Armstrong2001.pdf) by J. Scott Armstrong providing steps and principles to evaluate forecasts based on dense stack of academic research. 
-* another [piece by Armstrong](../tree/master/week_03/readings/Armstrong2012.pdf) on the differences between fitting models and generating forecasts
-* make sure to skim through this [piece by Armstrong and colleagues](../tree/master/week_03/readings/Armstrong_etal2015.pdf) compiling principles that summarize current knowledge on forecasting 
+* another [piece](../tree/master/week_03/readings/Armstrong2012.pdf) by Armstrong on the differences between fitting models and generating forecasts
+* make sure to skim through this [piece](../tree/master/week_03/readings/Armstrong_etal2015.pdf) by Armstrong and colleagues compiling principles that summarize current knowledge on forecasting 
 
 # Complementary readings 
 
